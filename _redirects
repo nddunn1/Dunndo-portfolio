@@ -1,0 +1,10 @@
+/custom-design  /book-a-commission/  301
+/home  /  301
+/store  /  301
+/store/*  /  301
+/cart  /  301
+/pricing  /book-a-commission/  301
+/photography-/-media  /selectworks/  301
+/photography-media  /selectworks/  301
+/photography-media/*  /selectworks/  301
+/_tools/*  /404.html  404

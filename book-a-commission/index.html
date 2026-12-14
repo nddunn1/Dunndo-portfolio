@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start a project — Dunndo</title>
+<meta name="claude:search" content="Portfolio website for a Seattle graphic designer. Visitors scroll an animated photo intro, then browse branding, apparel, poster and automotive projects. Clean, Apple-store-like layout with bold red accents.">
+<meta name="description" content="Graphic Designer &amp; Creative Director based in Seattle, WA. Brand identity, apparel, posters and campaigns.">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="">
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="Dunndo"></a>
+    <nav><a href="../selectworks/index.html">Work</a><a href="../about-1/index.html">About</a><a href="../book-a-commission/index.html" class=active>Contact</a></nav>
+    <a class="pill small" href="../book-a-commission/index.html">Start a project</a>
+    <button class="burger" aria-label="Menu" onclick="document.body.classList.toggle('open')"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+
+<section class="page-head">
+  <div class="wrap center">
+    <span class="eyebrow red">Contact</span>
+    <h1>Let’s create something.</h1>
+    <p class="lead">Turn your ideas into tangible designs. Tell me a little about your project, your brand or your car, and I’ll get back to you soon.</p>
+  </div>
+</section>
+<section class="section tight">
+  <div class="wrap contact">
+    <form class="form" name="contact" method="POST" action="../thanks/index.html" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contact">
+      <p hidden><label>Leave empty <input name="bot-field"></label></p>
+      <div class="row"><label>First name<input name="first-name" required></label><label>Last name<input name="last-name" required></label></div>
+      <label>Email<input type="email" name="email" required></label>
+      <label>What do you need?
+        <select name="type"><option>Logo / brand identity</option><option>Apparel</option><option>Poster / commission</option><option>Marketing design</option><option>Photo / video</option><option>Something else</option></select></label>
+      <label>Tell me about it<textarea name="message" rows="6" required></textarea></label>
+      <button class="pill" type="submit">Send message</button>
+    </form>
+    <aside class="contact-side">
+      <h3>Prefer email?</h3>
+      <p><a href="mailto:designbydunn@gmail.com">designbydunn@gmail.com</a></p>
+      <h3>Call or text</h3>
+      <p>425-295-1833</p>
+      <h3>Follow along</h3>
+      <p><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.linkedin.com/in/dunndo420" target="_blank" rel="noopener">LinkedIn</a></p>
+      <div class="side-media"><img src="../assets/img/c1f4b9e1.webp" alt="Custom car posters" loading=lazy></div>
+    </aside>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><img class="foot-logo" src="../assets/img/logo.png" alt="Dunndo"><p>Graphic Designer &amp; Creative Director<br>Seattle, WA</p></div>
+    <div><h4>Explore</h4><a href="../selectworks/index.html">Select Works</a><a href="../about-1/index.html">About</a><a href="../book-a-commission/index.html">Start a project</a></div>
+    <div><h4>Connect</h4><a href="mailto:designbydunn@gmail.com">designbydunn@gmail.com</a><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/dunndo420" target="_blank" rel="noopener">LinkedIn</a></div>
+  </div>
+  <div class="wrap foot-base">© 2026 Nathan Dunn · Dunndo. All rights reserved.</div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
